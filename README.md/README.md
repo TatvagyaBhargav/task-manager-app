@@ -21,7 +21,7 @@ A Full Stack JavaScript project using:
 ### 1. Clone Repository
 
 ```bash
-git clone <your-github-link>
+git clone https://github.com/TatvagyaBhargav/task-manager-app.git
 ```
 
 ### 2. Install Backend Dependencies
